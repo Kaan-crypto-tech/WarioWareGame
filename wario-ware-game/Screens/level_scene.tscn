@@ -6,7 +6,9 @@ load_path = "res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.cte
 [node name="Node2D" type="Node2D" unique_id=585417833]
 
 [node name="secondbackground" type="TextureRect" parent="." unique_id=647270582]
-offset_right = 309.0
-offset_bottom = 219.0
+offset_left = 1.0
+offset_top = 4.0
+offset_right = 1168.0
+offset_bottom = 637.0
 texture = SubResource("CompressedTexture2D_3sbux")
 expand_mode = 3

@@ -1,3 +1,12 @@
 [gd_scene format=3 uid="uid://63luvl73vuud"]
 
-[node name="Node2D" type="Node2D" unique_id=45288682]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3sbux"]
+load_path = "res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex"
+
+[node name="Node2D" type="Node2D" unique_id=585417833]
+
+[node name="secondbackground" type="TextureRect" parent="." unique_id=647270582]
+offset_right = 309.0
+offset_bottom = 219.0
+texture = SubResource("CompressedTexture2D_3sbux")
+expand_mode = 3
